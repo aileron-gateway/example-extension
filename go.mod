@@ -5,7 +5,7 @@ go 1.26
 godebug default=go1.24
 
 require (
-	github.com/aileron-gateway/aileron-gateway v1.2.3
+	github.com/aileron-gateway/aileron-gateway v1.2.4
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -13,7 +13,7 @@ require (
 	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.11-20251209175733-2a1774d88802.1 // indirect
 	buf.build/go/protovalidate v1.1.0 // indirect
 	cel.dev/expr v0.25.1 // indirect
-	github.com/aileron-projects/go v0.0.0-alpha.19 // indirect
+	github.com/aileron-projects/go v0.0.0-alpha.20 // indirect
 	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
